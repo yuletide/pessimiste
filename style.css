@@ -168,6 +168,8 @@ h2 {
 
 /* Live shows */
 .shows {
+  /* Muted purple lifted toward white so small show text keeps >= 4.5:1 contrast on the cards */
+  --shows-muted: color-mix(in srgb, var(--text-muted) 70%, var(--text));
   width: 100%;
   display: flex;
   flex-direction: column;
@@ -177,6 +179,7 @@ h2 {
 .shows-heading {
   text-align: center;
   font-weight: 400;
+  color: var(--shows-muted);
 }
 
 .shows-group {
@@ -195,7 +198,7 @@ h2 {
   font-weight: 400;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--text-muted);
+  color: var(--shows-muted);
 }
 
 .shows-label::after {
@@ -245,7 +248,7 @@ h2 {
   font-size: 12px;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--text-muted);
+  color: var(--shows-muted);
 }
 
 .show-date__day {
@@ -279,7 +282,7 @@ h2 {
   margin: 0;
   font-size: 15px;
   line-height: 1.3;
-  color: var(--text-muted);
+  color: var(--shows-muted);
 }
 
 a.show-place {
@@ -331,7 +334,7 @@ a.show-place:focus-visible span {
 .show-lineup li:not(:last-child)::after {
   content: "·";
   margin: 0 0.45em;
-  color: var(--text-muted);
+  color: var(--shows-muted);
 }
 
 .show-lineup strong {
@@ -351,7 +354,7 @@ a.show-place:focus-visible span {
   font-size: 11px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--text-muted);
+  color: var(--shows-muted);
 }
 
 .show-times dd {
@@ -417,9 +420,9 @@ a.show-place:focus-visible span {
 }
 
 .show-links a {
-  color: var(--text-muted);
+  color: var(--shows-muted);
   text-decoration: none;
-  border-bottom: 1px solid color-mix(in srgb, var(--text-muted) 40%, transparent);
+  border-bottom: 1px solid color-mix(in srgb, var(--shows-muted) 40%, transparent);
   transition: color 0.15s ease, border-color 0.15s ease;
 }
 
