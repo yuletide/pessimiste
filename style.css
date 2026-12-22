@@ -295,6 +295,7 @@ h2 {
 .show-poster img {
   display: block;
   width: 100%;
+  height: auto;
   max-height: 520px;
   border: 1px solid var(--border);
   border-radius: 4px;
